@@ -27,7 +27,7 @@
 
 ### Open-source building blocks
 
-Extracted from a live service, covered by tests that include abuse cases (replays, races, hostile input).
+Extracted from a live service I have been building since October 2026, covered by tests that include abuse cases (replays, races, hostile input).
 
 | Project | What it gives you |
 |---|---|
