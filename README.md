@@ -31,6 +31,7 @@ Taken from live production code, covered by tests, reviewed for abuse cases befo
 
 | Project | What it gives you |
 |---|---|
+| **[pii-redact](https://github.com/firstlocaldev/pii-redact)** | Hides emails, phones, cards, keys, tokens and seed phrases before text goes to an LLM or logs, then puts them back. TypeScript, zero deps. |
 | **[crypto-payments-evm](https://github.com/firstlocaldev/crypto-payments-evm)** | USDT payments on Polygon/BSC: a unique deposit address per order, derived from your xpub. 170+ tests. |
 | **[telegram-crypto-subscriptions](https://github.com/firstlocaldev/telegram-crypto-subscriptions)** | A ready Telegram bot that sells subscriptions for USDT and renews them the moment money lands. 180+ tests. |
 | **[telegram-miniapp-starter](https://github.com/firstlocaldev/telegram-miniapp-starter)** | Mini App + backend: signed Telegram login, rate limits, bot menu that opens the app. |
