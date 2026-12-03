@@ -51,8 +51,7 @@ Taken from live production code, covered by tests, reviewed for abuse cases befo
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
 ![Xray](https://img.shields.io/badge/Xray-1f2937)
-![Polygon](https://img.shields.io/badge/Polygon-7B3FE4?logo=polygon&logoColor=white)
-![BNB Chain](https://img.shields.io/badge/BNB_Chain-F0B90B?logo=binance&logoColor=black)
+![ethers.js](https://img.shields.io/badge/ethers.js-2535A0?logo=ethereum&logoColor=white)
 
 ---
 
