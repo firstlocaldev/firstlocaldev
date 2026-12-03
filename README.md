@@ -1,4 +1,6 @@
-<h1 align="center">firstlocaldev</h1>
+<p align="center">
+  <img src="assets/banner.jpg" alt="firstlocaldev — Anonymity · Local-first" width="100%">
+</p>
 
 <p align="center">
   <b>Privacy-first backends that run on <i>your</i> server.</b><br>
